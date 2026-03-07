@@ -10,16 +10,26 @@
 
 **Current Status:**
 - MyComputerCareer program (completing August 2026)
-- Certifications in progress: CompTIA A+, Network+, Security+, Azure Fundamentals, Linux Essentials
+- CompTIA A+ Core 1 (220-1101) -- completed March 2, 2026
+- Currently studying: CompTIA A+ Core 2 (220-1102)
+- CS50x (programming fundamentals, running alongside certs)
+- Remaining certs: Network+, Security+, Azure Fundamentals, Linux Essentials
 - Target specialization: GICSP (Global Industrial Cyber Security Professional)
 
-## Learning Projects
-(Building as I learn - updates coming)
+**Home Lab:**
+- **MUDKAT** -- primary Windows 11 Pro workstation (Ryzen 9 7900X, RTX 5070, 64GB DDR5-6000)
+- **Raspberry Pi 5 8GB** -- dashboard rotator, network monitoring
+- **Spiker T4 Pro mini PC** -- Ubuntu Server, Pi-hole + Unbound DNS planned
+- **jeff-linux-lab** -- Linux practice machine
+- Kali Linux VM and Ubuntu VM on MUDKAT
 
-- [ ] Basic Python security scripts
-- [ ] Home lab setup (VirtualBox VMs)
-- [ ] CTF challenges (TryHackMe, HackTheBox)
-- [ ] MITRE ATT&CK technique analysis
+## Learning Projects
+
+- [x] [Network scanner (Python)](https://github.com/Brave-Tip691/network-scanner)
+- [x] Pi dashboard rotator (Grafana + Uptime Kuma kiosk on Raspberry Pi)
+- [ ] MUDKAT-Tools (active, Claude Code project)
+- [ ] TryHackMe (ongoing)
+- [ ] Spiker homelab server setup (Ubuntu Server, static IP, headless)
 
 ## Contact
 - Email: jeff@jeffryanbooks.com
